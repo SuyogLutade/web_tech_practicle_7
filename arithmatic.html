@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button{
+            color: coral;
+        }
+        fieldset {
+            background-color: white;
+            color: rgb(8, 9, 2);
+      width: 300px;
+      text-align: center;
+      justify-content: center; 
+      align-items: center; 
+
+    }
+    body {
+        /* background: rgb(252, 253, 255); */
+      height: 100vh; 
+      display: flex;
+      justify-content: center; 
+      align-items: center; 
+    }
+    </style>
+</head>
+
+
+<body style="background-color: blanchedalmond;">
+    <fieldset>
+<legend><b><big>Two number calculator</big></b></legend>
+        <h4 style="display: flex;">ENTER NO 1:</h4> 
+         <input type="text" id="n1"><br>
+        <h4 style="display: flex;">ENTER NO 2:</h4>
+         <input type="text" id="n2">
+         <h4 style="display: flex;"><br><b>OUTPUT: </b></h4>
+         <fieldset  background-color="white" ><p id="op"></p></fieldset> 
+         <button onclick="add()">ADD</button>
+         <button onclick="sub()">SUB</button>
+         <button onclick="mul()">MUL</button>
+         <button onclick="div()">DIV</button>
+         <button onclick="mod()">MOD</button>
+    </fieldset>
+    <script>
+        nx1 = document.getElementById('n1');
+        nx2 = document.getElementById('n2');
+        function add() {
+            let n1 = Number(nx1.value);
+            let n2 = Number(nx2.value);
+            document.getElementById('op').textContent =  (n1 + n2)
+        }
+        function sub() {
+            let n1 = Number(nx1.value);
+            let n2 = Number(nx2.value);
+            document.getElementById('op').textContent =  (n1 - n2)
+        }
+        function mul() {
+            let n1 = Number(nx1.value);
+            let n2 = Number(nx2.value);
+            document.getElementById('op').textContent = (n1 * n2)
+        }
+        function div() {
+            let n1 = Number(nx1.value);
+            let n2 = Number(nx2.value);
+            document.getElementById('op').textContent =  (n1 / n2)
+        }
+        function mod() {
+            let n1 = Number(nx1.value);
+            let n2 = Number(nx2.value);
+            document.getElementById('op').textContent = (n1 % n2)
+        }
+    </script>
+</body>
+
+</html>

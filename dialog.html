@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        fieldset {
+            background-color: blanchedalmond;
+            color: rgb(8, 9, 2);
+      width: 300px;
+      text-align: center;
+
+    }
+    body {
+        /* background: rgb(252, 253, 255); */
+      height: 100vh; 
+      display: flex;
+      justify-content: center; 
+      align-items: center; 
+    }
+    button {
+        background-color: rgb(0, 200, 255);
+        color: rgb(255, 0, 93);
+    }
+    </style>
+</head>
+<body>
+    <fieldset width="300p">
+        <legend>
+
+            <p><big><b>Enter your choice</b></big></p>
+        </legend>
+
+        <button onclick="show()"><b>ALERT</b></button>
+        <button onclick="conf()"><B>CONFIRM</B></button>
+        <button onclick="pro()"><b>PROMPT</b></button>
+        <p id="op1"></p>
+        <p id="op"></p>
+    </fieldset>
+
+
+    <script>
+        function show() {
+            alert("WELCOME TO THIS WEBPAGE!!!");
+        }
+
+        function conf() {
+            let y = confirm("PLEASE CONFIRM TO ENTER?");
+            if (y) {
+                document.getElementById("op1").textContent = "You clicked OK ";
+            } else {
+                document.getElementById("op1").textContent = "You clicked Cancel ";
+            }
+        }
+
+        function pro() {
+            var x = prompt("ENTER YOUR NAME:");
+            if (x === null || x === "") {
+                document.getElementById("op").textContent = "WELCOME, USER";
+            } else {
+                document.getElementById("op").textContent = "WELCOME, " + x;
+            }
+        }
+    
+    </script>
+</body>
+</html>
